@@ -1,0 +1,5 @@
+# requirements.txt
+-e C:/Temp/Code/Compass_Framework
+
+# Dev dependencies
+pytest>=9.0.0
